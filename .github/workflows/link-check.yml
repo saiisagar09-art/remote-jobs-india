@@ -1,0 +1,33 @@
+name: Weekly link check
+
+on:
+  schedule:
+    - cron: "30 3 * * 1" # Mondays, 09:00 IST
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check every link in README.md
+        id: lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          # Some careers sites block automated visitors (403/429); those are not dead links.
+          args: --no-progress --accept 200,206,403,429 --max-retries 2 README.md
+          output: ./lychee-report.md
+          fail: false
+
+      - name: Open an issue if any link is broken
+        if: steps.lychee.outputs.exit_code != 0
+        uses: peter-evans/create-issue-from-file@v5
+        with:
+          title: "Broken links found by weekly check"
+          content-filepath: ./lychee-report.md
+          labels: broken-link, good first issue
