@@ -32,7 +32,7 @@ That's it! 🎉 An automatic check will run on your pull request. If it shows a 
 
 - **Fix or remove an entry** — same steps: edit the README and explain why in the pull request (for example "careers page moved to …" or "no longer hires in India, see …").
 - **Add a new section** — open an issue first so we can agree on the name.
-- **Can't make a pull request?** [Suggest a company with the form](../../issues/new/choose) instead.
+- **Can't make a pull request?** [Suggest a company with the form](https://github.com/saiisagar09-art/remote-jobs-india/issues/new/choose) instead.
 
 ## Rules for every entry
 

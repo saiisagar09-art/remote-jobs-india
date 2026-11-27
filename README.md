@@ -7,7 +7,7 @@ Most remote-job lists are written for the US and Europe. This one is for people 
 Every entry links to the **company's own careers page**, never to LinkedIn, Naukri or Indeed, so you apply directly.
 
 > Found a company that hired you (or a friend) remotely from India? **[Add it in 2 minutes →](CONTRIBUTING.md)**
-> Spotted a dead link or a company that stopped hiring in India? **[Report it →](../../issues/new/choose)**
+> Spotted a dead link or a company that stopped hiring in India? **[Report it →](https://github.com/saiisagar09-art/remote-jobs-india/issues/new/choose)**
 
 ## How to read the list
 
@@ -88,8 +88,8 @@ Every entry links to the **company's own careers page**, never to LinkedIn, Nauk
 This list only stays useful if people who actually get hired keep it current. You don't need to know how to code — you can edit this list right in your browser.
 
 - **Add a company:** follow the [step-by-step guide](CONTRIBUTING.md).
-- **Can't make a pull request?** [Suggest a company with a simple form](../../issues/new/choose) and a maintainer will add it.
-- **Want an easy first task?** Pick an issue labelled [`good first issue`](../../labels/good%20first%20issue).
+- **Can't make a pull request?** [Suggest a company with a simple form](https://github.com/saiisagar09-art/remote-jobs-india/issues/new/choose) and a maintainer will add it.
+- **Want an easy first task?** Pick an issue labelled [`good first issue`](https://github.com/saiisagar09-art/remote-jobs-india/labels/good%20first%20issue).
 
 Every pull request is checked automatically, so formatting mistakes are caught before anything is merged.
 
