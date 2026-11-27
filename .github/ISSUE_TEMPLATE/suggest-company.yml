@@ -1,0 +1,52 @@
+name: Suggest a company
+description: Can't make a pull request? Tell us about a company and a maintainer will add it.
+title: "Suggest: "
+labels: ["suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping other job seekers! If you can, please [add it yourself](https://github.com/saiisagar09-art/remote-jobs-india/blob/main/CONTRIBUTING.md) — it only takes 2 minutes in your browser.
+  - type: input
+    id: company
+    attributes:
+      label: Company name
+    validations:
+      required: true
+  - type: input
+    id: careers
+    attributes:
+      label: Careers page link
+      description: The company's own careers page (not LinkedIn, Naukri or Indeed).
+      placeholder: https://company.com/careers
+    validations:
+      required: true
+  - type: input
+    id: roles
+    attributes:
+      label: Role types they hire for remotely from India
+      placeholder: Customer support, content writing, data analysis
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type of work
+      multiple: true
+      options: [Full-time, Part-time, Contract, Freelance, Gig]
+    validations:
+      required: true
+  - type: dropdown
+    id: freshers
+    attributes:
+      label: Do they hire freshers?
+      options: ["Yes", "No", "Not stated"]
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: How do you know they hire remotely from India?
+      description: For example "I work there" or a link to a current job post that lists India.
+    validations:
+      required: true

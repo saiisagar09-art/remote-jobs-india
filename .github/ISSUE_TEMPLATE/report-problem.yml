@@ -1,0 +1,28 @@
+name: Report an outdated or wrong entry
+description: Dead link, company stopped hiring in India, or a scam.
+title: "Problem: "
+labels: ["outdated"]
+body:
+  - type: input
+    id: company
+    attributes:
+      label: Company name
+    validations:
+      required: true
+  - type: dropdown
+    id: problem
+    attributes:
+      label: What's wrong?
+      options:
+        - Careers link is broken or moved
+        - No longer hires remotely from India
+        - Details are wrong (roles, type, freshers)
+        - It asks candidates to pay money (scam)
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: The new link, or how you found out.
