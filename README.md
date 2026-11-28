@@ -18,7 +18,7 @@ Every entry links to the **company's own careers page**, never to LinkedIn, Nauk
 | **Freshers** | `Yes` if the company openly hires people with no experience, otherwise `Not stated` or `No` |
 | **Apply** | The company's own careers or application page |
 
-⚠️ Remote rules change by role. Before applying, check that the job post lists **India** (or "Anywhere" / "APAC") as an eligible location. Never pay anyone for a job — real employers don't charge fees.
+⚠️ Remote rules change by role. Before applying, check that the job post lists **India** (or "Anywhere" / "APAC") as an eligible location. Never pay anyone for a job — real employers don't charge fees. 🚨 **[How to spot and report job scams →](https://github.com/saiisagar09-art/job-scam-alerts-india)**
 
 ## Contents
 
